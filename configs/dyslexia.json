@@ -1,0 +1,8 @@
+{
+  "dataset": "dyslexia",
+  "screen": {
+    "width": 1680,
+    "height": 1050
+  },
+  "representation_mode": "all_valid_horizontal_c3"
+}

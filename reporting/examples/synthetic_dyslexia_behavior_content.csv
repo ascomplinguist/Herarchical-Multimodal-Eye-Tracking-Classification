@@ -1,0 +1,5 @@
+task,subject_id,stratify_label,content_id,measure,target_count,denominator_count,fold
+dyslexia,A,0,T1,long_fixation,1,2,0
+dyslexia,A,0,T4,long_fixation,9,10,0
+dyslexia,A,0,T5,long_fixation,0,0,0
+dyslexia,B,0,T1,long_fixation,1,4,0

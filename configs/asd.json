@@ -1,0 +1,8 @@
+{
+  "dataset": "asd",
+  "screen": {
+    "width": 1280,
+    "height": 1024
+  },
+  "representation_mode": "all_valid_horizontal_c3"
+}

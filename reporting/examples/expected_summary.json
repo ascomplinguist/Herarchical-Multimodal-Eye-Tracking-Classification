@@ -1,0 +1,56 @@
+[
+  {
+    "task": "merged",
+    "group": "TN",
+    "n": 2,
+    "Map1": -0.0175,
+    "Map2": 0.0175,
+    "Map3": 0.00875,
+    "Scalar": 0.004375
+  },
+  {
+    "task": "merged",
+    "group": "TP",
+    "n": 2,
+    "Map1": -0.0375,
+    "Map2": 0.0375,
+    "Map3": 0.01875,
+    "Scalar": 0.009375
+  },
+  {
+    "task": "control-vs-c",
+    "group": "TN",
+    "n": 2,
+    "Map1": -0.0205,
+    "Map2": 0.0205,
+    "Map3": 0.01025,
+    "Scalar": 0.005125
+  },
+  {
+    "task": "control-vs-c",
+    "group": "TP",
+    "n": 2,
+    "Map1": -0.0405,
+    "Map2": 0.0405,
+    "Map3": 0.02025,
+    "Scalar": 0.010125
+  },
+  {
+    "task": "control-vs-i",
+    "group": "TN",
+    "n": 2,
+    "Map1": -0.0235,
+    "Map2": 0.0235,
+    "Map3": 0.01175,
+    "Scalar": 0.005875
+  },
+  {
+    "task": "control-vs-i",
+    "group": "TP",
+    "n": 2,
+    "Map1": -0.0435,
+    "Map2": 0.0435,
+    "Map3": 0.02175,
+    "Scalar": 0.010875
+  }
+]

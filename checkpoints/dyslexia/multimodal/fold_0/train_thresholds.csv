@@ -1,0 +1,10 @@
+fold,content_id,channel,threshold,unit,n_train_events
+0,T1,0,400.1385000000009,ms,7278
+0,T1,1,0.0553356750430463,screen_diagonal_fraction,5281
+0,T1,2,0.0396514921256664,screen_diagonal_fraction,1439
+0,T4,0,319.92849999998,ms,9218
+0,T4,1,0.0277006469797137,screen_diagonal_fraction,6644
+0,T4,2,0.0221268247940137,screen_diagonal_fraction,2138
+0,T5,0,495.9110000003129,ms,11965
+0,T5,1,0.0208340059510774,screen_diagonal_fraction,8843
+0,T5,2,0.0175808219812483,screen_diagonal_fraction,2661

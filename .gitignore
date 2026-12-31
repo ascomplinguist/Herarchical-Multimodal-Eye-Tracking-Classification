@@ -1,0 +1,43 @@
+__pycache__/
+*.pyc
+outputs/
+runs/
+*.pt
+!checkpoints/**/best_loss.pt
+*.pth
+.venv/
+
+# Local pre-publication comparison with original private manifests/predictions.
+/legacy_checkpoint.py
+
+# Local environment inventories, snapshots and development validation reports.
+/local_reports/
+
+# Local development tests; not included in the public package.
+/tests/
+
+# Generated predictions, explanations and analysis outputs from README examples.
+/predictions/
+/xai/
+/analyses/
+/adhd_splits.json
+
+# Local data, backups and diagnostic logs.
+/data/
+/raw_data/
+/backup/
+/backups/
+*.log
+
+# Local environment settings; sanitized example templates may be published.
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Test and notebook caches.
+.pytest_cache/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/

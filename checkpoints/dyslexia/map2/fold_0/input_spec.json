@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "dataset": "dyslexia",
+  "metadata": {
+    "dataset": "dyslexia",
+    "representation_name": "dyslexia_all_valid_horizontal_c3",
+    "representation_version": "7",
+    "image_channels": "3",
+    "c1_definition": "fixed_gaussian_log1p_all_measurement_valid_fixation_duration",
+    "c2_definition": "all_valid_rightward_transition_count",
+    "c3_definition": "all_valid_leftward_transition_count",
+    "off_aoi_definition": "measurement_valid_and_screen_inside_and_not_text_aoi",
+    "roi_definition": "fixed_screen_1680x1050",
+    "output_size": "224",
+    "gaussian_sigma_px": "2.0",
+    "scalar_schema_version": "1",
+    "structure_schema_version": "2",
+    "scalar_feature_order": "log1p_recording_duration_ms|log1p_fixation_count|log1p_total_fixation_duration_ms|mean_fixation_duration_ms|std_fixation_duration_ms|mean_saccade_duration_ms|std_saccade_duration_ms|mean_saccade_amplitude_roi|std_saccade_amplitude_roi|regression_fraction|mean_progression_amplitude_roi|mean_regression_amplitude_roi"
+  },
+  "content_ids": [
+    "T1",
+    "T4",
+    "T5"
+  ],
+  "content_policy": "Same reading tasks/articles or stimulus labels and coordinate system as the source study."
+}

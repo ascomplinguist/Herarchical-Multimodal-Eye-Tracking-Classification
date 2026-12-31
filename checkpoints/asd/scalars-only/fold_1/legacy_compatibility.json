@@ -1,0 +1,77 @@
+{
+  "status": "verified_for_inference",
+  "dataset": "asd",
+  "checkpoint_sha256": "c8f4a20d0b20bb37aa928d5efe76de82be5c7b78838b55f8c3b4f9c73c6f0655",
+  "legacy_dataset_fingerprint": "e172fe4e982395fcef8e45b99e25d37447d5172c4433c512324111c57ec82aa5",
+  "current_dataset_fingerprint": "e172fe4e982395fcef8e45b99e25d37447d5172c4433c512324111c57ec82aa5",
+  "fold": 1,
+  "epoch": 99,
+  "n_test_participants": 12,
+  "maximum_probability_error": 8.940696710757479e-08,
+  "prediction_tolerance": 0.0005,
+  "model_settings": {
+    "model_name": "cnn",
+    "input_mode": "scalar",
+    "aggregation": "gated_attention",
+    "pretrained": false,
+    "weights_path": null,
+    "freeze_backbone": false,
+    "scalar_hidden_dim": 16,
+    "observation_dim": 64,
+    "attention_dim": 8,
+    "cnn_width": 64,
+    "dropout": 0.5,
+    "image_channels": 3,
+    "classifier_hidden_dim": 32
+  },
+  "pair_task": null,
+  "group_to_target": null,
+  "normalization": {
+    "image_clip": [
+      14.525389671325684,
+      2.0,
+      2.0
+    ],
+    "image_mean": [
+      0.002737478818744421,
+      0.0019416653085500002,
+      0.001995801692828536
+    ],
+    "image_std": [
+      0.03231620416045189,
+      0.0330161415040493,
+      0.03338661044836044
+    ],
+    "scalar_mean": [
+      8.14727783203125,
+      2.2398312091827393,
+      7.873404502868652,
+      380.6095886230469,
+      229.34547424316406,
+      49.82965850830078,
+      34.342185974121094,
+      0.08097748458385468,
+      0.07978072762489319,
+      0.4689800441265106,
+      0.11732633411884308,
+      0.12014807760715485
+    ],
+    "scalar_std": [
+      1.1282994747161865,
+      0.9219812154769897,
+      1.0913125276565552,
+      245.9898681640625,
+      193.4755401611328,
+      38.060203552246094,
+      42.096378326416016,
+      0.054592736065387726,
+      0.045172616839408875,
+      0.2730623781681061,
+      0.08808115124702454,
+      0.09305821359157562
+    ],
+    "scalar_scaling": "standard"
+  },
+  "verification_scope": "Original held-out participants only; same-fold archived predictions compared locally.",
+  "input_spec_sha256": "3487316ab5ae98ae8a2b177b8bbed721c4a5a78ee9504cebf0eb589d40bca651"
+}

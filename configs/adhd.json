@@ -1,0 +1,8 @@
+{
+  "dataset": "adhd",
+  "screen": {
+    "width": 1024,
+    "height": 768
+  },
+  "representation_mode": "all_valid_horizontal_c3"
+}

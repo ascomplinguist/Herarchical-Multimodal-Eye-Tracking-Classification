@@ -1,0 +1,20 @@
+# Full research environment: preprocessing, training, evaluation, XAI and figures.
+# Python 3.12. Install the appropriate CPU/CUDA PyTorch build first (see README).
+# These pins record the observed environment, not a clean-install validation.
+
+# Data processing and maps
+numpy==2.5.2
+pandas==3.0.5
+opencv-python-headless==5.0.0.93
+
+# Deep-learning training and custom Integrated Gradients
+torch==2.6.0
+
+# Machine-learning baselines, metrics and numerical tools
+scikit-learn==1.9.0
+scipy==1.18.0
+joblib==1.5.3
+
+# XAI plots and manuscript figures
+matplotlib==3.11.2
+Pillow==12.3.0

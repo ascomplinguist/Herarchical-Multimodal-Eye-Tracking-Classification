@@ -1,0 +1,7 @@
+task,subject_id,stratify_label,content_id,measure,target_count,denominator_count,fold
+adhd,A,1,0,long_fixation,1,2,0
+adhd,A,1,1,long_fixation,9,10,0
+adhd,A,1,2,long_fixation,0,0,0
+adhd,B,1,0,long_fixation,1,4,0
+adhd,C,2,0,long_fixation,3,5,0
+adhd,D,3,0,long_fixation,4,5,0
